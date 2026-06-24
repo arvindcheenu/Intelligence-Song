@@ -1,5 +1,5 @@
 import './styles.css';
-import { buildVerseLines, openWordRange, OPEN_WORD_CAP } from './generator.js';
+import { buildVerseLines, OPEN_WORD_CAP, DEFAULT_WORD_MIN, DEFAULT_WORD_MAX } from './generator.js';
 import { POOL, HOOKW } from './parse.js';
 import { renderSheet } from './render.js';
 import beatUrl from './assets/beat.mp3';
@@ -222,7 +222,7 @@ function showMix() {
 
 function saveMix() {
   try {
-    localStorage.setItem(STORE_KEY, JSON.stringify({ v: 2, sections: mixSections, nextId, nextVerseNum, wordMin: openWordRange.min, wordMax: openWordRange.max }));
+    localStorage.setItem(STORE_KEY, JSON.stringify({ v: 3, sections: mixSections, nextId, nextVerseNum }));
   } catch { /* ignore */ }
 }
 
@@ -240,18 +240,21 @@ function loadMix() {
       if (sec.kind === 'verse') {
         if (sec.verseNum == null) sec.verseNum = ++maxVNum;
         else maxVNum = Math.max(maxVNum, sec.verseNum);
+        // Back-compat (v < 3): seed per-verse wordMin/wordMax from old top-level values.
+        if ((saved.v ?? 1) < 3) {
+          if (sec.wordMin == null) sec.wordMin = saved.wordMin ?? DEFAULT_WORD_MIN;
+          if (sec.wordMax == null) sec.wordMax = saved.wordMax ?? DEFAULT_WORD_MAX;
+        }
       }
     }
     nextVerseNum = saved.nextVerseNum || maxVNum + 1;
-    if (saved.wordMin != null) openWordRange.min = Math.max(2, Math.min(saved.wordMax ?? OPEN_WORD_CAP, saved.wordMin));
-    if (saved.wordMax != null) openWordRange.max = Math.max(saved.wordMin ?? 2, Math.min(OPEN_WORD_CAP, saved.wordMax));
     return true;
   } catch { return false; }
 }
 
 function setAsDefault() {
   try {
-    localStorage.setItem(DEFAULT_KEY, JSON.stringify({ v: 2, sections: mixSections, nextId, nextVerseNum, wordMin: openWordRange.min, wordMax: openWordRange.max }));
+    localStorage.setItem(DEFAULT_KEY, JSON.stringify({ v: 3, sections: mixSections, nextId, nextVerseNum }));
   } catch { /* ignore */ }
   updateDefaultBtn();
 }
@@ -269,14 +272,16 @@ function resetToDefault() {
           if (sec.kind === 'verse') {
             if (sec.verseNum == null) sec.verseNum = ++maxVNum;
             else maxVNum = Math.max(maxVNum, sec.verseNum);
+            // Back-compat (v < 3): seed per-verse wordMin/wordMax from old top-level values.
+            if ((saved.v ?? 1) < 3) {
+              if (sec.wordMin == null) sec.wordMin = saved.wordMin ?? DEFAULT_WORD_MIN;
+              if (sec.wordMax == null) sec.wordMax = saved.wordMax ?? DEFAULT_WORD_MAX;
+            }
           }
         }
         nextVerseNum = saved.nextVerseNum || maxVNum + 1;
-        if (saved.wordMin != null) openWordRange.min = Math.max(2, Math.min(saved.wordMax ?? OPEN_WORD_CAP, saved.wordMin));
-        if (saved.wordMax != null) openWordRange.max = Math.max(saved.wordMin ?? 2, Math.min(OPEN_WORD_CAP, saved.wordMax));
         updateLabels();
         saveMix();
-        syncWordRange();
         showMix();
         return;
       }
@@ -284,7 +289,6 @@ function resetToDefault() {
   } catch { /* fall through */ }
   initMix();
   saveMix();
-  syncWordRange();
   showMix();
 }
 
@@ -293,7 +297,6 @@ function resetDefault() {
   updateDefaultBtn();
   initMix();
   saveMix();
-  syncWordRange();
   showMix();
 }
 
@@ -307,7 +310,11 @@ function initMix() {
   mixSections = [];
   nextId = 1;
   nextVerseNum = 1;
-  const verse = () => ({ id: makeId(), kind: 'verse', label: '', lines: buildVerseLines(DEFAULT_LINE_COUNT), repeat: 1, lineCount: DEFAULT_LINE_COUNT, verseNum: makeVerseNum() });
+  const verse = () => {
+    const wordMin = DEFAULT_WORD_MIN;
+    const wordMax = Math.min(DEFAULT_WORD_MAX, OPEN_WORD_CAP);
+    return { id: makeId(), kind: 'verse', label: '', lines: buildVerseLines(DEFAULT_LINE_COUNT, { min: wordMin, max: wordMax }), repeat: 1, lineCount: DEFAULT_LINE_COUNT, verseNum: makeVerseNum(), wordMin, wordMax };
+  };
   mixSections.push(verse());
   mixSections.push(verse());
   mixSections.push({ id: makeId(), kind: 'break', label: 'Break', lines: [currentHook], repeat: 8 });
@@ -321,7 +328,9 @@ function initMix() {
 
 function addVerse() {
   const lc = DEFAULT_LINE_COUNT;
-  mixSections.push({ id: makeId(), kind: 'verse', label: '', lines: buildVerseLines(lc), repeat: 1, lineCount: lc, verseNum: makeVerseNum() });
+  const wordMin = DEFAULT_WORD_MIN;
+  const wordMax = Math.min(DEFAULT_WORD_MAX, OPEN_WORD_CAP);
+  mixSections.push({ id: makeId(), kind: 'verse', label: '', lines: buildVerseLines(lc, { min: wordMin, max: wordMax }), repeat: 1, lineCount: lc, verseNum: makeVerseNum(), wordMin, wordMax });
   updateLabels();
   saveMix();
   showMix();
@@ -361,15 +370,31 @@ function changeLineCount(id, delta) {
   const sec = mixSections.find((s) => s.id === id);
   if (!sec || sec.kind !== 'verse') return;
   sec.lineCount = Math.max(1, Math.min(16, (sec.lineCount ?? DEFAULT_LINE_COUNT) + delta));
-  sec.lines = buildVerseLines(sec.lineCount);
+  sec.lines = buildVerseLines(sec.lineCount, { min: sec.wordMin, max: sec.wordMax });
   saveMix();
   showMix();
 }
 
 function regenMix() {
   for (const sec of mixSections) {
-    if (sec.kind === 'verse') sec.lines = buildVerseLines(sec.lineCount ?? DEFAULT_LINE_COUNT);
+    if (sec.kind === 'verse') sec.lines = buildVerseLines(sec.lineCount ?? DEFAULT_LINE_COUNT, { min: sec.wordMin, max: sec.wordMax });
   }
+  saveMix();
+  showMix();
+}
+
+function changeWordMin(id, delta) {
+  const sec = mixSections.find((s) => s.id === id);
+  if (!sec || sec.kind !== 'verse') return;
+  sec.wordMin = Math.max(2, Math.min(sec.wordMax ?? OPEN_WORD_CAP, (sec.wordMin ?? DEFAULT_WORD_MIN) + delta));
+  saveMix();
+  showMix();
+}
+
+function changeWordMax(id, delta) {
+  const sec = mixSections.find((s) => s.id === id);
+  if (!sec || sec.kind !== 'verse') return;
+  sec.wordMax = Math.max(sec.wordMin ?? 2, Math.min(OPEN_WORD_CAP, (sec.wordMax ?? DEFAULT_WORD_MAX) + delta));
   saveMix();
   showMix();
 }
@@ -442,6 +467,57 @@ function renderMixPanel() {
       inc.textContent = '+';
       row.appendChild(inc);
 
+      // Words-per-line min control
+      const wMinLabel = document.createElement('span');
+      wMinLabel.className = 'mix-row__words-label';
+      wMinLabel.textContent = 'W';
+      row.appendChild(wMinLabel);
+
+      const wMinDec = document.createElement('button');
+      wMinDec.className = 'mix-row__btn';
+      wMinDec.type = 'button';
+      wMinDec.dataset.action = 'decWordMin';
+      wMinDec.textContent = '−';
+      row.appendChild(wMinDec);
+
+      const wMinVal = document.createElement('span');
+      wMinVal.className = 'mix-row__count';
+      wMinVal.title = 'Min words per line';
+      wMinVal.textContent = `${sec.wordMin ?? DEFAULT_WORD_MIN}`;
+      row.appendChild(wMinVal);
+
+      const wMinInc = document.createElement('button');
+      wMinInc.className = 'mix-row__btn';
+      wMinInc.type = 'button';
+      wMinInc.dataset.action = 'incWordMin';
+      wMinInc.textContent = '+';
+      row.appendChild(wMinInc);
+
+      const wSep = document.createElement('span');
+      wSep.className = 'mix-row__words-sep';
+      wSep.textContent = '–';
+      row.appendChild(wSep);
+
+      const wMaxDec = document.createElement('button');
+      wMaxDec.className = 'mix-row__btn';
+      wMaxDec.type = 'button';
+      wMaxDec.dataset.action = 'decWordMax';
+      wMaxDec.textContent = '−';
+      row.appendChild(wMaxDec);
+
+      const wMaxVal = document.createElement('span');
+      wMaxVal.className = 'mix-row__count';
+      wMaxVal.title = 'Max words per line';
+      wMaxVal.textContent = `${sec.wordMax ?? DEFAULT_WORD_MAX}`;
+      row.appendChild(wMaxVal);
+
+      const wMaxInc = document.createElement('button');
+      wMaxInc.className = 'mix-row__btn';
+      wMaxInc.type = 'button';
+      wMaxInc.dataset.action = 'incWordMax';
+      wMaxInc.textContent = '+';
+      row.appendChild(wMaxInc);
+
       const repeatBtn = document.createElement('button');
       repeatBtn.className = 'mix-row__btn';
       repeatBtn.type = 'button';
@@ -498,6 +574,10 @@ mixListEl.addEventListener('click', (e) => {
   else if (action === 'inc') changeRepeat(id, +1);
   else if (action === 'decLines') changeLineCount(id, -1);
   else if (action === 'incLines') changeLineCount(id, +1);
+  else if (action === 'decWordMin') changeWordMin(id, -1);
+  else if (action === 'incWordMin') changeWordMin(id, +1);
+  else if (action === 'decWordMax') changeWordMax(id, -1);
+  else if (action === 'incWordMax') changeWordMax(id, +1);
 });
 
 // Drag-and-drop reorder ───────────────────────────────────────────────────────
@@ -568,7 +648,6 @@ mixListEl.addEventListener('dragend', () => {
 
 document.getElementById('settings').addEventListener('click', () => {
   renderMixPanel();
-  syncWordRange();
   updateDefaultBtn();
   panel.showModal();
 });
@@ -586,32 +665,7 @@ document.getElementById('set-default').addEventListener('click', setAsDefault);
 document.getElementById('reset-to-default').addEventListener('click', resetToDefault);
 document.getElementById('reset-default').addEventListener('click', resetDefault);
 
-// Word range controls ─────────────────────────────────────────────────────────
 
-const minValEl = document.getElementById('min-val');
-const maxValEl = document.getElementById('max-val');
-
-function syncWordRange() {
-  minValEl.textContent = openWordRange.min;
-  maxValEl.textContent = openWordRange.max;
-}
-
-function changeMin(delta) {
-  openWordRange.min = Math.max(2, Math.min(openWordRange.max, openWordRange.min + delta));
-  syncWordRange();
-  saveMix();
-}
-
-function changeMax(delta) {
-  openWordRange.max = Math.max(openWordRange.min, Math.min(OPEN_WORD_CAP, openWordRange.max + delta));
-  syncWordRange();
-  saveMix();
-}
-
-document.getElementById('min-dec').addEventListener('click', () => changeMin(-1));
-document.getElementById('min-inc').addEventListener('click', () => changeMin(+1));
-document.getElementById('max-dec').addEventListener('click', () => changeMax(-1));
-document.getElementById('max-inc').addEventListener('click', () => changeMax(+1));
 
 // ─── Transport ────────────────────────────────────────────────────────────────
 
