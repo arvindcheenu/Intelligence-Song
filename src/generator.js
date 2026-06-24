@@ -33,7 +33,10 @@ const OPEN_BEATS = SNAP_AT - 1; // beats the opening words fill (1 .. SNAP_AT-1)
 // it live; read fresh on every line. A word needs >= 2 beats, so at most
 // OPEN_BEATS / 2 words fit.
 export const OPEN_WORD_CAP = OPEN_BEATS >> 1;
-export const openWordRange = { min: 3, max: 5 };
+export const DEFAULT_WORD_MIN = 3;
+export const DEFAULT_WORD_MAX = 5;
+// Kept for back-compat (seeding defaults in loadMix / resetToDefault).
+export const openWordRange = { min: DEFAULT_WORD_MIN, max: DEFAULT_WORD_MAX };
 // Number of lines a generated verse holds. Mutable so the UI can retune it live;
 // read fresh each time a verse is built.
 export const verseLength = { lines: 8 };
@@ -63,8 +66,7 @@ const shuffle = (a) => {
   return a;
 };
 
-function buildOpening(avail) {
-  const { min: openMin, max: openMax } = openWordRange;
+function buildOpening(avail, openMin, openMax) {
   function dfs(p, rem, chosen) {
     if (rem === 0)
       return chosen.length >= openMin && chosen.length <= openMax ? chosen.slice() : null;
@@ -125,11 +127,11 @@ function pickFresh(pool, st, line) {
 
 // `verseMono` collects every monosyllable already used this verse (whether as an
 // opening word or as a snap) so none is reused within the verse.
-function buildLine(verseMono) {
-  let opening = buildOpening(OPEN.filter((w) => !openCycle.used.has(w.display) && !verseMono.has(w.display)));
+function buildLine(verseMono, openMin, openMax) {
+  let opening = buildOpening(OPEN.filter((w) => !openCycle.used.has(w.display) && !verseMono.has(w.display)), openMin, openMax);
   if (!opening) {
     openCycle.used.clear(); // openings cycled (or remainder can't fit) — reset,
-    opening = buildOpening(OPEN.filter((w) => !openCycle.last.has(w.display) && !verseMono.has(w.display))); // skipping last line's words
+    opening = buildOpening(OPEN.filter((w) => !openCycle.last.has(w.display) && !verseMono.has(w.display)), openMin, openMax); // skipping last line's words
   }
   if (!opening) return null;
   const openDisplays = opening.map((w) => w.display);
@@ -166,12 +168,14 @@ export function getHookText() {
   return hook.charAt(0).toUpperCase() + hook.slice(1);
 }
 
-export function buildVerseLines(lineCount) {
+export function buildVerseLines(lineCount, { min, max } = {}) {
+  const openMin = min != null ? min : openWordRange.min;
+  const openMax = max != null ? max : openWordRange.max;
   const n = lineCount != null ? lineCount : verseLength.lines;
   const verseMono = new Set(); // monosyllables are unique within a verse
   const lines = [];
   for (let i = 0; i < n; i++) {
-    const L = buildLine(verseMono);
+    const L = buildLine(verseMono, openMin, openMax);
     if (!L) continue;
     L.opening.forEach((w) => openCycle.used.add(w.display));
     snapCycle.used.add(L.snap.display);

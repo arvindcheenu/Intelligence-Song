@@ -336,33 +336,19 @@ body {
   background: color-mix(in srgb, red 30%, transparent);
   color: var(--paper);
 }
-.words-row {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 10px 0 12px;
-  margin-bottom: 12px;
-}
-.words-label {
-  flex: 1;
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: color-mix(in srgb, var(--paper) 50%, var(--ink));
-}
-.words-control {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-}
-.words-control__name {
+.mix-row__words-label {
   font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
+  font-weight: 800;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: color-mix(in srgb, var(--paper) 40%, transparent);
-  margin-right: 2px;
+  margin-left: 6px;
+  flex-shrink: 0;
+}
+.mix-row__words-sep {
+  font-size: 0.75rem;
+  color: color-mix(in srgb, var(--paper) 35%, transparent);
+  flex-shrink: 0;
 }
 .mix-actions {
   display: flex;
