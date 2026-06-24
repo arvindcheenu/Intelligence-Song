@@ -1,0 +1,1300 @@
+{
+  "bpm": 127,
+  "words": [
+    {
+      "word": "bake",
+      "syllables": 1,
+      "syllabized": "bake",
+      "stress": 0,
+      "ssml": "bake"
+    },
+    {
+      "word": "beam",
+      "syllables": 1,
+      "syllabized": "beam",
+      "stress": 0,
+      "ssml": "beam"
+    },
+    {
+      "word": "blanch",
+      "syllables": 1,
+      "syllabized": "blanch",
+      "stress": 0,
+      "ssml": "blanch"
+    },
+    {
+      "word": "boop",
+      "syllables": 1,
+      "syllabized": "boop",
+      "stress": 0,
+      "ssml": "boop"
+    },
+    {
+      "word": "brew",
+      "syllables": 1,
+      "syllabized": "brew",
+      "stress": 0,
+      "ssml": "brew"
+    },
+    {
+      "word": "bun",
+      "syllables": 1,
+      "syllabized": "bun",
+      "stress": 0,
+      "ssml": "bun"
+    },
+    {
+      "word": "churn",
+      "syllables": 1,
+      "syllabized": "churn",
+      "stress": 0,
+      "ssml": "churn"
+    },
+    {
+      "word": "cook",
+      "syllables": 1,
+      "syllabized": "cook",
+      "stress": 0,
+      "ssml": "cook"
+    },
+    {
+      "word": "craft",
+      "syllables": 1,
+      "syllabized": "craft",
+      "stress": 0,
+      "ssml": "craft"
+    },
+    {
+      "word": "crunch",
+      "syllables": 1,
+      "syllabized": "crunch",
+      "stress": 0,
+      "ssml": "crunch"
+    },
+    {
+      "word": "do",
+      "syllables": 1,
+      "syllabized": "do",
+      "stress": 0,
+      "ssml": "do"
+    },
+    {
+      "word": "ebb",
+      "syllables": 1,
+      "syllabized": "ebb",
+      "stress": 0,
+      "ssml": "ebb"
+    },
+    {
+      "word": "flow",
+      "syllables": 1,
+      "syllabized": "flow",
+      "stress": 0,
+      "ssml": "flow"
+    },
+    {
+      "word": "forge",
+      "syllables": 1,
+      "syllabized": "forge",
+      "stress": 0,
+      "ssml": "forge"
+    },
+    {
+      "word": "form",
+      "syllables": 1,
+      "syllabized": "form",
+      "stress": 0,
+      "ssml": "form"
+    },
+    {
+      "word": "frost",
+      "syllables": 1,
+      "syllabized": "frost",
+      "stress": 0,
+      "ssml": "frost"
+    },
+    {
+      "word": "groove",
+      "syllables": 1,
+      "syllabized": "groove",
+      "stress": 0,
+      "ssml": "groove"
+    },
+    {
+      "word": "gust",
+      "syllables": 1,
+      "syllabized": "gust",
+      "stress": 0,
+      "ssml": "gust"
+    },
+    {
+      "word": "hash",
+      "syllables": 1,
+      "syllabized": "hash",
+      "stress": 0,
+      "ssml": "hash"
+    },
+    {
+      "word": "hatch",
+      "syllables": 1,
+      "syllabized": "hatch",
+      "stress": 0,
+      "ssml": "hatch"
+    },
+    {
+      "word": "herd",
+      "syllables": 1,
+      "syllabized": "herd",
+      "stress": 0,
+      "ssml": "herd"
+    },
+    {
+      "word": "honk",
+      "syllables": 1,
+      "syllabized": "honk",
+      "stress": 0,
+      "ssml": "honk"
+    },
+    {
+      "word": "knead",
+      "syllables": 1,
+      "syllabized": "knead",
+      "stress": 0,
+      "ssml": "knead"
+    },
+    {
+      "word": "mist",
+      "syllables": 1,
+      "syllabized": "mist",
+      "stress": 0,
+      "ssml": "mist"
+    },
+    {
+      "word": "mull",
+      "syllables": 1,
+      "syllabized": "mull",
+      "stress": 0,
+      "ssml": "mull"
+    },
+    {
+      "word": "muse",
+      "syllables": 1,
+      "syllabized": "muse",
+      "stress": 0,
+      "ssml": "muse"
+    },
+    {
+      "word": "nest",
+      "syllables": 1,
+      "syllabized": "nest",
+      "stress": 0,
+      "ssml": "nest"
+    },
+    {
+      "word": "pounce",
+      "syllables": 1,
+      "syllabized": "pounce",
+      "stress": 0,
+      "ssml": "pounce"
+    },
+    {
+      "word": "proof",
+      "syllables": 1,
+      "syllabized": "proof",
+      "stress": 0,
+      "ssml": "proof"
+    },
+    {
+      "word": "roost",
+      "syllables": 1,
+      "syllabized": "roost",
+      "stress": 0,
+      "ssml": "roost"
+    },
+    {
+      "word": "schlep",
+      "syllables": 1,
+      "syllabized": "schlep",
+      "stress": 0,
+      "ssml": "schlep"
+    },
+    {
+      "word": "sketch",
+      "syllables": 1,
+      "syllabized": "sketch",
+      "stress": 0,
+      "ssml": "sketch"
+    },
+    {
+      "word": "smoosh",
+      "syllables": 1,
+      "syllabized": "smoosh",
+      "stress": 0,
+      "ssml": "smoosh"
+    },
+    {
+      "word": "spin",
+      "syllables": 1,
+      "syllabized": "spin",
+      "stress": 0,
+      "ssml": "spin"
+    },
+    {
+      "word": "sprout",
+      "syllables": 1,
+      "syllabized": "sprout",
+      "stress": 0,
+      "ssml": "sprout"
+    },
+    {
+      "word": "stew",
+      "syllables": 1,
+      "syllabized": "stew",
+      "stress": 0,
+      "ssml": "stew"
+    },
+    {
+      "word": "swirl",
+      "syllables": 1,
+      "syllabized": "swirl",
+      "stress": 0,
+      "ssml": "swirl"
+    },
+    {
+      "word": "swoop",
+      "syllables": 1,
+      "syllabized": "swoop",
+      "stress": 0,
+      "ssml": "swoop"
+    },
+    {
+      "word": "think",
+      "syllables": 1,
+      "syllabized": "think",
+      "stress": 0,
+      "ssml": "think"
+    },
+    {
+      "word": "twist",
+      "syllables": 1,
+      "syllabized": "twist",
+      "stress": 0,
+      "ssml": "twist"
+    },
+    {
+      "word": "vibe",
+      "syllables": 1,
+      "syllabized": "vibe",
+      "stress": 0,
+      "ssml": "vibe"
+    },
+    {
+      "word": "warp",
+      "syllables": 1,
+      "syllabized": "warp",
+      "stress": 0,
+      "ssml": "warp"
+    },
+    {
+      "word": "whir",
+      "syllables": 1,
+      "syllabized": "whir",
+      "stress": 0,
+      "ssml": "whir"
+    },
+    {
+      "word": "whisk",
+      "syllables": 1,
+      "syllabized": "whisk",
+      "stress": 0,
+      "ssml": "whisk"
+    },
+    {
+      "word": "work",
+      "syllables": 1,
+      "syllabized": "work",
+      "stress": 0,
+      "ssml": "work"
+    },
+    {
+      "word": "zest",
+      "syllables": 1,
+      "syllabized": "zest",
+      "stress": 0,
+      "ssml": "zest"
+    },
+    {
+      "word": "action",
+      "syllables": 2,
+      "syllabized": "ac-tion",
+      "stress": 0,
+      "ssml": "ac<break time=\"472.44ms\"/>tion"
+    },
+    {
+      "word": "bebop",
+      "syllables": 2,
+      "syllabized": "be-bop",
+      "stress": 0,
+      "ssml": "be<break time=\"472.44ms\"/>bop"
+    },
+    {
+      "word": "billow",
+      "syllables": 2,
+      "syllabized": "bil-low",
+      "stress": 0,
+      "ssml": "bil<break time=\"472.44ms\"/>low"
+    },
+    {
+      "word": "boogie",
+      "syllables": 2,
+      "syllabized": "boo-gie",
+      "stress": 0,
+      "ssml": "boo<break time=\"472.44ms\"/>gie"
+    },
+    {
+      "word": "bootstrap",
+      "syllables": 2,
+      "syllabized": "boot-strap",
+      "stress": 0,
+      "ssml": "boot<break time=\"472.44ms\"/>strap"
+    },
+    {
+      "word": "burrow",
+      "syllables": 2,
+      "syllabized": "bur-row",
+      "stress": 0,
+      "ssml": "bur<break time=\"472.44ms\"/>row"
+    },
+    {
+      "word": "cascade",
+      "syllables": 2,
+      "syllabized": "cas-cade",
+      "stress": 1,
+      "ssml": "cas<break time=\"472.44ms\"/>cade"
+    },
+    {
+      "word": "channel",
+      "syllables": 2,
+      "syllabized": "chan-nel",
+      "stress": 0,
+      "ssml": "chan<break time=\"472.44ms\"/>nel"
+    },
+    {
+      "word": "compose",
+      "syllables": 2,
+      "syllabized": "com-pose",
+      "stress": 1,
+      "ssml": "com<break time=\"472.44ms\"/>pose"
+    },
+    {
+      "word": "compute",
+      "syllables": 2,
+      "syllabized": "com-pute",
+      "stress": 1,
+      "ssml": "com<break time=\"472.44ms\"/>pute"
+    },
+    {
+      "word": "concoct",
+      "syllables": 2,
+      "syllabized": "con-coct",
+      "stress": 1,
+      "ssml": "con<break time=\"472.44ms\"/>coct"
+    },
+    {
+      "word": "create",
+      "syllables": 2,
+      "syllabized": "cre-ate",
+      "stress": 1,
+      "ssml": "cre<break time=\"472.44ms\"/>ate"
+    },
+    {
+      "word": "doodle",
+      "syllables": 2,
+      "syllabized": "doo-dle",
+      "stress": 0,
+      "ssml": "doo<break time=\"472.44ms\"/>dle"
+    },
+    {
+      "word": "drizzle",
+      "syllables": 2,
+      "syllabized": "driz-zle",
+      "stress": 0,
+      "ssml": "driz<break time=\"472.44ms\"/>zle"
+    },
+    {
+      "word": "effect",
+      "syllables": 2,
+      "syllabized": "ef-fect",
+      "stress": 1,
+      "ssml": "ef<break time=\"472.44ms\"/>fect"
+    },
+    {
+      "word": "enchant",
+      "syllables": 2,
+      "syllabized": "en-chant",
+      "stress": 1,
+      "ssml": "en<break time=\"472.44ms\"/>chant"
+    },
+    {
+      "word": "ferment",
+      "syllables": 2,
+      "syllabized": "fer-ment",
+      "stress": 1,
+      "ssml": "fer<break time=\"472.44ms\"/>ment"
+    },
+    {
+      "word": "flambé",
+      "syllables": 2,
+      "syllabized": "flam-bé",
+      "stress": 1,
+      "ssml": "flam<break time=\"472.44ms\"/>bé"
+    },
+    {
+      "word": "flummox",
+      "syllables": 2,
+      "syllabized": "flum-mox",
+      "stress": 0,
+      "ssml": "flum<break time=\"472.44ms\"/>mox"
+    },
+    {
+      "word": "flutter",
+      "syllables": 2,
+      "syllabized": "flut-ter",
+      "stress": 0,
+      "ssml": "flut<break time=\"472.44ms\"/>ter"
+    },
+    {
+      "word": "frolic",
+      "syllables": 2,
+      "syllabized": "frol-ic",
+      "stress": 0,
+      "ssml": "frol<break time=\"472.44ms\"/>ic"
+    },
+    {
+      "word": "gallop",
+      "syllables": 2,
+      "syllabized": "gal-lop",
+      "stress": 0,
+      "ssml": "gal<break time=\"472.44ms\"/>lop"
+    },
+    {
+      "word": "garnish",
+      "syllables": 2,
+      "syllabized": "gar-nish",
+      "stress": 0,
+      "ssml": "gar<break time=\"472.44ms\"/>nish"
+    },
+    {
+      "word": "infer",
+      "syllables": 2,
+      "syllabized": "in-fer",
+      "stress": 1,
+      "ssml": "in<break time=\"472.44ms\"/>fer"
+    },
+    {
+      "word": "infuse",
+      "syllables": 2,
+      "syllabized": "in-fuse",
+      "stress": 1,
+      "ssml": "in<break time=\"472.44ms\"/>fuse"
+    },
+    {
+      "word": "leaven",
+      "syllables": 2,
+      "syllabized": "leav-en",
+      "stress": 0,
+      "ssml": "leav<break time=\"472.44ms\"/>en"
+    },
+    {
+      "word": "moonwalk",
+      "syllables": 2,
+      "syllabized": "moon-walk",
+      "stress": 0,
+      "ssml": "moon<break time=\"472.44ms\"/>walk"
+    },
+    {
+      "word": "mosey",
+      "syllables": 2,
+      "syllabized": "mo-sey",
+      "stress": 0,
+      "ssml": "mo<break time=\"472.44ms\"/>sey"
+    },
+    {
+      "word": "muster",
+      "syllables": 2,
+      "syllabized": "mus-ter",
+      "stress": 0,
+      "ssml": "mus<break time=\"472.44ms\"/>ter"
+    },
+    {
+      "word": "noodle",
+      "syllables": 2,
+      "syllabized": "noo-dle",
+      "stress": 0,
+      "ssml": "noo<break time=\"472.44ms\"/>dle"
+    },
+    {
+      "word": "orbit",
+      "syllables": 2,
+      "syllabized": "or-bit",
+      "stress": 0,
+      "ssml": "or<break time=\"472.44ms\"/>bit"
+    },
+    {
+      "word": "osmose",
+      "syllables": 2,
+      "syllabized": "os-mose",
+      "stress": 0,
+      "ssml": "os<break time=\"472.44ms\"/>mose"
+    },
+    {
+      "word": "peruse",
+      "syllables": 2,
+      "syllabized": "pe-ruse",
+      "stress": 1,
+      "ssml": "pe<break time=\"472.44ms\"/>ruse"
+    },
+    {
+      "word": "ponder",
+      "syllables": 2,
+      "syllabized": "pon-der",
+      "stress": 0,
+      "ssml": "pon<break time=\"472.44ms\"/>der"
+    },
+    {
+      "word": "process",
+      "syllables": 2,
+      "syllabized": "proc-ess",
+      "stress": 0,
+      "ssml": "proc<break time=\"472.44ms\"/>ess"
+    },
+    {
+      "word": "putter",
+      "syllables": 2,
+      "syllabized": "put-ter",
+      "stress": 0,
+      "ssml": "put<break time=\"472.44ms\"/>ter"
+    },
+    {
+      "word": "puzzle",
+      "syllables": 2,
+      "syllabized": "puz-zle",
+      "stress": 0,
+      "ssml": "puz<break time=\"472.44ms\"/>zle"
+    },
+    {
+      "word": "sauté",
+      "syllables": 2,
+      "syllabized": "sau-té",
+      "stress": 1,
+      "ssml": "sau<break time=\"472.44ms\"/>té"
+    },
+    {
+      "word": "scamper",
+      "syllables": 2,
+      "syllabized": "scam-per",
+      "stress": 0,
+      "ssml": "scam<break time=\"472.44ms\"/>per"
+    },
+    {
+      "word": "scurry",
+      "syllables": 2,
+      "syllabized": "scur-ry",
+      "stress": 0,
+      "ssml": "scur<break time=\"472.44ms\"/>ry"
+    },
+    {
+      "word": "season",
+      "syllables": 2,
+      "syllabized": "sea-son",
+      "stress": 0,
+      "ssml": "sea<break time=\"472.44ms\"/>son"
+    },
+    {
+      "word": "shimmy",
+      "syllables": 2,
+      "syllabized": "shim-my",
+      "stress": 0,
+      "ssml": "shim<break time=\"472.44ms\"/>my"
+    },
+    {
+      "word": "simmer",
+      "syllables": 2,
+      "syllabized": "sim-mer",
+      "stress": 0,
+      "ssml": "sim<break time=\"472.44ms\"/>mer"
+    },
+    {
+      "word": "slither",
+      "syllables": 2,
+      "syllabized": "slith-er",
+      "stress": 0,
+      "ssml": "slith<break time=\"472.44ms\"/>er"
+    },
+    {
+      "word": "sockhop",
+      "syllables": 2,
+      "syllabized": "sock-hop",
+      "stress": 0,
+      "ssml": "sock<break time=\"472.44ms\"/>hop"
+    },
+    {
+      "word": "spelunk",
+      "syllables": 2,
+      "syllabized": "spe-lunk",
+      "stress": 1,
+      "ssml": "spe<break time=\"472.44ms\"/>lunk"
+    },
+    {
+      "word": "temper",
+      "syllables": 2,
+      "syllabized": "tem-per",
+      "stress": 0,
+      "ssml": "tem<break time=\"472.44ms\"/>per"
+    },
+    {
+      "word": "thunder",
+      "syllables": 2,
+      "syllabized": "thun-der",
+      "stress": 0,
+      "ssml": "thun<break time=\"472.44ms\"/>der"
+    },
+    {
+      "word": "tinker",
+      "syllables": 2,
+      "syllabized": "tin-ker",
+      "stress": 0,
+      "ssml": "tin<break time=\"472.44ms\"/>ker"
+    },
+    {
+      "word": "transmute",
+      "syllables": 2,
+      "syllabized": "trans-mute",
+      "stress": 1,
+      "ssml": "trans<break time=\"472.44ms\"/>mute"
+    },
+    {
+      "word": "unfurl",
+      "syllables": 2,
+      "syllabized": "un-furl",
+      "stress": 1,
+      "ssml": "un<break time=\"472.44ms\"/>furl"
+    },
+    {
+      "word": "waddle",
+      "syllables": 2,
+      "syllabized": "wad-dle",
+      "stress": 0,
+      "ssml": "wad<break time=\"472.44ms\"/>dle"
+    },
+    {
+      "word": "wander",
+      "syllables": 2,
+      "syllabized": "wan-der",
+      "stress": 0,
+      "ssml": "wan<break time=\"472.44ms\"/>der"
+    },
+    {
+      "word": "whirlpool",
+      "syllables": 2,
+      "syllabized": "whirl-pool",
+      "stress": 0,
+      "ssml": "whirl<break time=\"472.44ms\"/>pool"
+    },
+    {
+      "word": "wibble",
+      "syllables": 2,
+      "syllabized": "wib-ble",
+      "stress": 0,
+      "ssml": "wib<break time=\"472.44ms\"/>ble"
+    },
+    {
+      "word": "wrangle",
+      "syllables": 2,
+      "syllabized": "wran-gle",
+      "stress": 0,
+      "ssml": "wran<break time=\"472.44ms\"/>gle"
+    },
+    {
+      "word": "zigzag",
+      "syllables": 2,
+      "syllabized": "zig-zag",
+      "stress": 0,
+      "ssml": "zig<break time=\"472.44ms\"/>zag"
+    },
+    {
+      "word": "accomplish",
+      "syllables": 3,
+      "syllabized": "ac-com-plish",
+      "stress": 1,
+      "ssml": "ac<break time=\"472.44ms\"/>com<break time=\"472.44ms\"/>plish"
+    },
+    {
+      "word": "actualize",
+      "syllables": 4,
+      "syllabized": "ac-tu-a-lize",
+      "stress": 0,
+      "ssml": "ac<break time=\"472.44ms\"/>tu<break time=\"472.44ms\"/>a<break time=\"472.44ms\"/>lize"
+    },
+    {
+      "word": "architect",
+      "syllables": 3,
+      "syllabized": "ar-chi-tect",
+      "stress": 1,
+      "ssml": "ar<break time=\"472.44ms\"/>chi<break time=\"472.44ms\"/>tect"
+    },
+    {
+      "word": "befuddle",
+      "syllables": 3,
+      "syllabized": "be-fud-dle",
+      "stress": 0,
+      "ssml": "be<break time=\"472.44ms\"/>fud<break time=\"472.44ms\"/>dle"
+    },
+    {
+      "word": "bloviate",
+      "syllables": 3,
+      "syllabized": "blo-vi-ate",
+      "stress": 0,
+      "ssml": "blo<break time=\"472.44ms\"/>vi<break time=\"472.44ms\"/>ate"
+    },
+    {
+      "word": "boondoggle",
+      "syllables": 3,
+      "syllabized": "boon-dog-gle",
+      "stress": 0,
+      "ssml": "boon<break time=\"472.44ms\"/>dog<break time=\"472.44ms\"/>gle"
+    },
+    {
+      "word": "calculate",
+      "syllables": 3,
+      "syllabized": "cal-cu-late",
+      "stress": 0,
+      "ssml": "cal<break time=\"472.44ms\"/>cu<break time=\"472.44ms\"/>late"
+    },
+    {
+      "word": "canoodle",
+      "syllables": 3,
+      "syllabized": "ca-noo-dle",
+      "stress": 1,
+      "ssml": "ca<break time=\"472.44ms\"/>noo<break time=\"472.44ms\"/>dle"
+    },
+    {
+      "word": "caramelize",
+      "syllables": 4,
+      "syllabized": "car-a-mel-ize",
+      "stress": 0,
+      "ssml": "car<break time=\"472.44ms\"/>a<break time=\"472.44ms\"/>mel<break time=\"472.44ms\"/>ize"
+    },
+    {
+      "word": "catapult",
+      "syllables": 3,
+      "syllabized": "cat-a-pult",
+      "stress": 0,
+      "ssml": "cat<break time=\"472.44ms\"/>a<break time=\"472.44ms\"/>pult"
+    },
+    {
+      "word": "cerebrate",
+      "syllables": 3,
+      "syllabized": "cer-e-brate",
+      "stress": 0,
+      "ssml": "cer<break time=\"472.44ms\"/>e<break time=\"472.44ms\"/>brate"
+    },
+    {
+      "word": "choreograph",
+      "syllables": 4,
+      "syllabized": "cho-re-o-graph",
+      "stress": 0,
+      "ssml": "cho<break time=\"472.44ms\"/>re<break time=\"472.44ms\"/>o<break time=\"472.44ms\"/>graph"
+    },
+    {
+      "word": "coalesce",
+      "syllables": 3,
+      "syllabized": "co-a-lesce",
+      "stress": 2,
+      "ssml": "co<break time=\"472.44ms\"/>a<break time=\"472.44ms\"/>lesce"
+    },
+    {
+      "word": "cogitate",
+      "syllables": 3,
+      "syllabized": "cog-i-tate",
+      "stress": 0,
+      "ssml": "cog<break time=\"472.44ms\"/>i<break time=\"472.44ms\"/>tate"
+    },
+    {
+      "word": "combobulate",
+      "syllables": 4,
+      "syllabized": "com-bob-u-late",
+      "stress": 1,
+      "ssml": "com<break time=\"472.44ms\"/>bob<break time=\"472.44ms\"/>u<break time=\"472.44ms\"/>late"
+    },
+    {
+      "word": "consider",
+      "syllables": 3,
+      "syllabized": "con-sid-er",
+      "stress": 1,
+      "ssml": "con<break time=\"472.44ms\"/>sid<break time=\"472.44ms\"/>er"
+    },
+    {
+      "word": "contemplate",
+      "syllables": 3,
+      "syllabized": "con-tem-plate",
+      "stress": 0,
+      "ssml": "con<break time=\"472.44ms\"/>tem<break time=\"472.44ms\"/>plate"
+    },
+    {
+      "word": "crystallize",
+      "syllables": 3,
+      "syllabized": "crys-tal-lize",
+      "stress": 0,
+      "ssml": "crys<break time=\"472.44ms\"/>tal<break time=\"472.44ms\"/>lize"
+    },
+    {
+      "word": "cultivate",
+      "syllables": 3,
+      "syllabized": "cul-ti-vate",
+      "stress": 0,
+      "ssml": "cul<break time=\"472.44ms\"/>ti<break time=\"472.44ms\"/>vate"
+    },
+    {
+      "word": "decipher",
+      "syllables": 3,
+      "syllabized": "de-ci-pher",
+      "stress": 1,
+      "ssml": "de<break time=\"472.44ms\"/>ci<break time=\"472.44ms\"/>pher"
+    },
+    {
+      "word": "deliberate",
+      "syllables": 4,
+      "syllabized": "de-lib-er-ate",
+      "stress": 1,
+      "ssml": "de<break time=\"472.44ms\"/>lib<break time=\"472.44ms\"/>er<break time=\"472.44ms\"/>ate"
+    },
+    {
+      "word": "determine",
+      "syllables": 3,
+      "syllabized": "de-ter-mine",
+      "stress": 1,
+      "ssml": "de<break time=\"472.44ms\"/>ter<break time=\"472.44ms\"/>mine"
+    },
+    {
+      "word": "dillydally",
+      "syllables": 4,
+      "syllabized": "dil-ly-dal-ly",
+      "stress": 0,
+      "ssml": "dil<break time=\"472.44ms\"/>ly<break time=\"472.44ms\"/>dal<break time=\"472.44ms\"/>ly"
+    },
+    {
+      "word": "discombobulate",
+      "syllables": 5,
+      "syllabized": "dis-com-bob-u-late",
+      "stress": 0,
+      "ssml": "dis<break time=\"472.44ms\"/>com<break time=\"472.44ms\"/>bob<break time=\"472.44ms\"/>u<break time=\"472.44ms\"/>late"
+    },
+    {
+      "word": "elucidate",
+      "syllables": 4,
+      "syllabized": "e-lu-ci-date",
+      "stress": 1,
+      "ssml": "e<break time=\"472.44ms\"/>lu<break time=\"472.44ms\"/>ci<break time=\"472.44ms\"/>date"
+    },
+    {
+      "word": "embellish",
+      "syllables": 3,
+      "syllabized": "em-bel-lish",
+      "stress": 1,
+      "ssml": "em<break time=\"472.44ms\"/>bel<break time=\"472.44ms\"/>lish"
+    },
+    {
+      "word": "envision",
+      "syllables": 3,
+      "syllabized": "en-vi-sion",
+      "stress": 1,
+      "ssml": "en<break time=\"472.44ms\"/>vi<break time=\"472.44ms\"/>sion"
+    },
+    {
+      "word": "evaporate",
+      "syllables": 4,
+      "syllabized": "e-vap-o-rate",
+      "stress": 1,
+      "ssml": "e<break time=\"472.44ms\"/>vap<break time=\"472.44ms\"/>o<break time=\"472.44ms\"/>rate"
+    },
+    {
+      "word": "fiddlefaddle",
+      "syllables": 4,
+      "syllabized": "fid-dle-fad-dle",
+      "stress": 0,
+      "ssml": "fid<break time=\"472.44ms\"/>dle<break time=\"472.44ms\"/>fad<break time=\"472.44ms\"/>dle"
+    },
+    {
+      "word": "finagle",
+      "syllables": 3,
+      "syllabized": "fi-na-gle",
+      "stress": 1,
+      "ssml": "fi<break time=\"472.44ms\"/>na<break time=\"472.44ms\"/>gle"
+    },
+    {
+      "word": "flibbertigibbet",
+      "syllables": 5,
+      "syllabized": "flib-ber-ti-gib-bet",
+      "stress": 0,
+      "ssml": "flib<break time=\"472.44ms\"/>ber<break time=\"472.44ms\"/>ti<break time=\"472.44ms\"/>gib<break time=\"472.44ms\"/>bet"
+    },
+    {
+      "word": "gallivant",
+      "syllables": 3,
+      "syllabized": "gal-li-vant",
+      "stress": 0,
+      "ssml": "gal<break time=\"472.44ms\"/>li<break time=\"472.44ms\"/>vant"
+    },
+    {
+      "word": "generate",
+      "syllables": 3,
+      "syllabized": "gen-er-ate",
+      "stress": 0,
+      "ssml": "gen<break time=\"472.44ms\"/>er<break time=\"472.44ms\"/>ate"
+    },
+    {
+      "word": "gesticulate",
+      "syllables": 4,
+      "syllabized": "ges-tic-u-late",
+      "stress": 1,
+      "ssml": "ges<break time=\"472.44ms\"/>tic<break time=\"472.44ms\"/>u<break time=\"472.44ms\"/>late"
+    },
+    {
+      "word": "germinate",
+      "syllables": 3,
+      "syllabized": "ger-mi-nate",
+      "stress": 0,
+      "ssml": "ger<break time=\"472.44ms\"/>mi<break time=\"472.44ms\"/>nate"
+    },
+    {
+      "word": "gitify",
+      "syllables": 3,
+      "syllabized": "git-i-fy",
+      "stress": 0,
+      "ssml": "git<break time=\"472.44ms\"/>i<break time=\"472.44ms\"/>fy"
+    },
+    {
+      "word": "harmonize",
+      "syllables": 3,
+      "syllabized": "har-mo-nize",
+      "stress": 0,
+      "ssml": "har<break time=\"472.44ms\"/>mo<break time=\"472.44ms\"/>nize"
+    },
+    {
+      "word": "hullaballoo",
+      "syllables": 4,
+      "syllabized": "hul-la-bal-loo",
+      "stress": 3,
+      "ssml": "hul<break time=\"472.44ms\"/>la<break time=\"472.44ms\"/>bal<break time=\"472.44ms\"/>loo"
+    },
+    {
+      "word": "hyperspace",
+      "syllables": 3,
+      "syllabized": "hy-per-space",
+      "stress": 0,
+      "ssml": "hy<break time=\"472.44ms\"/>per<break time=\"472.44ms\"/>space"
+    },
+    {
+      "word": "ideate",
+      "syllables": 3,
+      "syllabized": "i-de-ate",
+      "stress": 0,
+      "ssml": "i<break time=\"472.44ms\"/>de<break time=\"472.44ms\"/>ate"
+    },
+    {
+      "word": "imagine",
+      "syllables": 3,
+      "syllabized": "i-mag-ine",
+      "stress": 1,
+      "ssml": "i<break time=\"472.44ms\"/>mag<break time=\"472.44ms\"/>ine"
+    },
+    {
+      "word": "improvise",
+      "syllables": 3,
+      "syllabized": "im-pro-vise",
+      "stress": 0,
+      "ssml": "im<break time=\"472.44ms\"/>pro<break time=\"472.44ms\"/>vise"
+    },
+    {
+      "word": "incubate",
+      "syllables": 3,
+      "syllabized": "in-cu-bate",
+      "stress": 0,
+      "ssml": "in<break time=\"472.44ms\"/>cu<break time=\"472.44ms\"/>bate"
+    },
+    {
+      "word": "ionize",
+      "syllables": 3,
+      "syllabized": "i-on-ize",
+      "stress": 0,
+      "ssml": "i<break time=\"472.44ms\"/>on<break time=\"472.44ms\"/>ize"
+    },
+    {
+      "word": "jitterbug",
+      "syllables": 3,
+      "syllabized": "jit-ter-bug",
+      "stress": 0,
+      "ssml": "jit<break time=\"472.44ms\"/>ter<break time=\"472.44ms\"/>bug"
+    },
+    {
+      "word": "julienne",
+      "syllables": 3,
+      "syllabized": "ju-li-enne",
+      "stress": 2,
+      "ssml": "ju<break time=\"472.44ms\"/>li<break time=\"472.44ms\"/>enne"
+    },
+    {
+      "word": "levitate",
+      "syllables": 3,
+      "syllabized": "lev-i-tate",
+      "stress": 0,
+      "ssml": "lev<break time=\"472.44ms\"/>i<break time=\"472.44ms\"/>tate"
+    },
+    {
+      "word": "lollygag",
+      "syllables": 3,
+      "syllabized": "lol-ly-gag",
+      "stress": 0,
+      "ssml": "lol<break time=\"472.44ms\"/>ly<break time=\"472.44ms\"/>gag"
+    },
+    {
+      "word": "manifest",
+      "syllables": 3,
+      "syllabized": "man-i-fest",
+      "stress": 0,
+      "ssml": "man<break time=\"472.44ms\"/>i<break time=\"472.44ms\"/>fest"
+    },
+    {
+      "word": "marinate",
+      "syllables": 3,
+      "syllabized": "mar-i-nate",
+      "stress": 0,
+      "ssml": "mar<break time=\"472.44ms\"/>i<break time=\"472.44ms\"/>nate"
+    },
+    {
+      "word": "meander",
+      "syllables": 3,
+      "syllabized": "me-an-der",
+      "stress": 1,
+      "ssml": "me<break time=\"472.44ms\"/>an<break time=\"472.44ms\"/>der"
+    },
+    {
+      "word": "metamorphose",
+      "syllables": 4,
+      "syllabized": "met-a-mor-phose",
+      "stress": 2,
+      "ssml": "met<break time=\"472.44ms\"/>a<break time=\"472.44ms\"/>mor<break time=\"472.44ms\"/>phose"
+    },
+    {
+      "word": "nebulize",
+      "syllables": 3,
+      "syllabized": "neb-u-lize",
+      "stress": 0,
+      "ssml": "neb<break time=\"472.44ms\"/>u<break time=\"472.44ms\"/>lize"
+    },
+    {
+      "word": "newspaper",
+      "syllables": 3,
+      "syllabized": "news-pa-per",
+      "stress": 0,
+      "ssml": "news<break time=\"472.44ms\"/>pa<break time=\"472.44ms\"/>per"
+    },
+    {
+      "word": "nucleate",
+      "syllables": 3,
+      "syllabized": "nu-cle-ate",
+      "stress": 0,
+      "ssml": "nu<break time=\"472.44ms\"/>cle<break time=\"472.44ms\"/>ate"
+    },
+    {
+      "word": "orchestrate",
+      "syllables": 3,
+      "syllabized": "or-ches-trate",
+      "stress": 0,
+      "ssml": "or<break time=\"472.44ms\"/>ches<break time=\"472.44ms\"/>trate"
+    },
+    {
+      "word": "perambulate",
+      "syllables": 4,
+      "syllabized": "per-am-bu-late",
+      "stress": 1,
+      "ssml": "per<break time=\"472.44ms\"/>am<break time=\"472.44ms\"/>bu<break time=\"472.44ms\"/>late"
+    },
+    {
+      "word": "percolate",
+      "syllables": 3,
+      "syllabized": "per-co-late",
+      "stress": 0,
+      "ssml": "per<break time=\"472.44ms\"/>co<break time=\"472.44ms\"/>late"
+    },
+    {
+      "word": "philosophise",
+      "syllables": 4,
+      "syllabized": "phi-los-o-phise",
+      "stress": 1,
+      "ssml": "phi<break time=\"472.44ms\"/>los<break time=\"472.44ms\"/>o<break time=\"472.44ms\"/>phise"
+    },
+    {
+      "word": "photosynthesize",
+      "syllables": 5,
+      "syllabized": "pho-to-syn-the-size",
+      "stress": 2,
+      "ssml": "pho<break time=\"472.44ms\"/>to<break time=\"472.44ms\"/>syn<break time=\"472.44ms\"/>the<break time=\"472.44ms\"/>size"
+    },
+    {
+      "word": "pollinate",
+      "syllables": 3,
+      "syllabized": "pol-li-nate",
+      "stress": 0,
+      "ssml": "pol<break time=\"472.44ms\"/>li<break time=\"472.44ms\"/>nate"
+    },
+    {
+      "word": "pontificate",
+      "syllables": 4,
+      "syllabized": "pon-tif-i-cate",
+      "stress": 1,
+      "ssml": "pon<break time=\"472.44ms\"/>tif<break time=\"472.44ms\"/>i<break time=\"472.44ms\"/>cate"
+    },
+    {
+      "word": "precipitate",
+      "syllables": 4,
+      "syllabized": "pre-cip-i-tate",
+      "stress": 1,
+      "ssml": "pre<break time=\"472.44ms\"/>cip<break time=\"472.44ms\"/>i<break time=\"472.44ms\"/>tate"
+    },
+    {
+      "word": "prestidigitate",
+      "syllables": 5,
+      "syllabized": "pres-ti-dig-i-tate",
+      "stress": 2,
+      "ssml": "pres<break time=\"472.44ms\"/>ti<break time=\"472.44ms\"/>dig<break time=\"472.44ms\"/>i<break time=\"472.44ms\"/>tate"
+    },
+    {
+      "word": "propagate",
+      "syllables": 3,
+      "syllabized": "prop-a-gate",
+      "stress": 0,
+      "ssml": "prop<break time=\"472.44ms\"/>a<break time=\"472.44ms\"/>gate"
+    },
+    {
+      "word": "quantumize",
+      "syllables": 3,
+      "syllabized": "quan-tum-ize",
+      "stress": 0,
+      "ssml": "quan<break time=\"472.44ms\"/>tum<break time=\"472.44ms\"/>ize"
+    },
+    {
+      "word": "razzledazzle",
+      "syllables": 4,
+      "syllabized": "ra-zzle-da-zzle",
+      "stress": 2,
+      "ssml": "ra<break time=\"472.44ms\"/>zzle<break time=\"472.44ms\"/>da<break time=\"472.44ms\"/>zzle"
+    },
+    {
+      "word": "razzmatazz",
+      "syllables": 3,
+      "syllabized": "razz-ma-tazz",
+      "stress": 2,
+      "ssml": "razz<break time=\"472.44ms\"/>ma<break time=\"472.44ms\"/>tazz"
+    },
+    {
+      "word": "recombobulate",
+      "syllables": 5,
+      "syllabized": "re-com-bob-u-late",
+      "stress": 0,
+      "ssml": "re<break time=\"472.44ms\"/>com<break time=\"472.44ms\"/>bob<break time=\"472.44ms\"/>u<break time=\"472.44ms\"/>late"
+    },
+    {
+      "word": "reticulate",
+      "syllables": 4,
+      "syllabized": "re-tic-u-late",
+      "stress": 1,
+      "ssml": "re<break time=\"472.44ms\"/>tic<break time=\"472.44ms\"/>u<break time=\"472.44ms\"/>late"
+    },
+    {
+      "word": "ruminate",
+      "syllables": 3,
+      "syllabized": "ru-mi-nate",
+      "stress": 0,
+      "ssml": "ru<break time=\"472.44ms\"/>mi<break time=\"472.44ms\"/>nate"
+    },
+    {
+      "word": "shenanigan",
+      "syllables": 4,
+      "syllabized": "she-nan-i-gan",
+      "stress": 1,
+      "ssml": "she<break time=\"472.44ms\"/>nan<break time=\"472.44ms\"/>i<break time=\"472.44ms\"/>gan"
+    },
+    {
+      "word": "skedaddle",
+      "syllables": 3,
+      "syllabized": "ske-dad-dle",
+      "stress": 1,
+      "ssml": "ske<break time=\"472.44ms\"/>dad<break time=\"472.44ms\"/>dle"
+    },
+    {
+      "word": "sublimate",
+      "syllables": 3,
+      "syllabized": "sub-li-mate",
+      "stress": 0,
+      "ssml": "sub<break time=\"472.44ms\"/>li<break time=\"472.44ms\"/>mate"
+    },
+    {
+      "word": "symbiote",
+      "syllables": 3,
+      "syllabized": "sym-bi-ote",
+      "stress": 0,
+      "ssml": "sym<break time=\"472.44ms\"/>bi<break time=\"472.44ms\"/>ote"
+    },
+    {
+      "word": "synthesize",
+      "syllables": 3,
+      "syllabized": "syn-the-size",
+      "stress": 0,
+      "ssml": "syn<break time=\"472.44ms\"/>the<break time=\"472.44ms\"/>size"
+    },
+    {
+      "word": "tomfooler",
+      "syllables": 3,
+      "syllabized": "tom-foo-ler",
+      "stress": 1,
+      "ssml": "tom<break time=\"472.44ms\"/>foo<break time=\"472.44ms\"/>ler"
+    },
+    {
+      "word": "topsyturvy",
+      "syllables": 4,
+      "syllabized": "top-sy-tur-vy",
+      "stress": 2,
+      "ssml": "top<break time=\"472.44ms\"/>sy<break time=\"472.44ms\"/>tur<break time=\"472.44ms\"/>vy"
+    },
+    {
+      "word": "transfigure",
+      "syllables": 3,
+      "syllabized": "trans-fig-ure",
+      "stress": 1,
+      "ssml": "trans<break time=\"472.44ms\"/>fig<break time=\"472.44ms\"/>ure"
+    },
+    {
+      "word": "undulate",
+      "syllables": 3,
+      "syllabized": "un-du-late",
+      "stress": 0,
+      "ssml": "un<break time=\"472.44ms\"/>du<break time=\"472.44ms\"/>late"
+    },
+    {
+      "word": "unravel",
+      "syllables": 3,
+      "syllabized": "un-rav-el",
+      "stress": 1,
+      "ssml": "un<break time=\"472.44ms\"/>rav<break time=\"472.44ms\"/>el"
+    },
+    {
+      "word": "whatchamacallit",
+      "syllables": 5,
+      "syllabized": "what-cha-ma-call-it",
+      "stress": 0,
+      "ssml": "what<break time=\"472.44ms\"/>cha<break time=\"472.44ms\"/>ma<break time=\"472.44ms\"/>call<break time=\"472.44ms\"/>it"
+    }
+  ]
+}

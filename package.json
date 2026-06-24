@@ -1,0 +1,21 @@
+{
+  "name": "intelligence-song",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A generative, stress-aligned word chant — homage to Technologic, rebuilt as a Vite app.",
+  "scripts": {
+    "start": "npm run build && npm run preview",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "generate:words": "node scripts/build-words.js",
+    "generate:recording-lists": "node scripts/generate-recording-lists.mjs",
+    "generate:audio": "node scripts/generate-elevenlabs-audio.mjs",
+    "generate:audio:mono-tail": "node scripts/generate-elevenlabs-audio.mjs --mono-tail"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10",
+    "vite-plugin-singlefile": "^2.0.3"
+  }
+}

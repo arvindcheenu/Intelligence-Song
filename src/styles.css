@@ -1,0 +1,488 @@
+:root {
+  /* The main theme color, used for text and primary accents. Adjust this to change the whole palette. */
+  --brand: #ff5512;
+}
+:root {
+  --ink: var(--brand); /* the verses */
+  --surface: hsl(from var(--ink) calc(h - 90) s calc(l * 0.09)); /* ink hue −83°, same saturation, 10% of ink lightness → #10001a */
+  --paper: #fff7e6; /* the chant */
+  --btn-ring: color-mix(in srgb, var(--paper) 92%, var(--ink));
+  --btn-raise: 0 7px 18px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  --btn-press: 0 2px 8px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  /* Shared button palettes (aliased per variant below). */
+  --btn-primary-bg: var(--ink);
+  --btn-primary-fg: var(--surface);
+  --btn-primary-bg-hover: hsl(from var(--ink) calc(h + 16) s l);
+  --btn-primary-fg-hover: var(--surface);
+  --btn-primary-bg-active: hsl(from var(--ink) calc(h - 10) s calc(l - 12));
+  --btn-primary-fg-active: var(--paper);
+  --btn-primary-bg-focus: hsl(from var(--ink) calc(h + 24) s calc(l + 6));
+  --btn-primary-fg-focus: var(--surface);
+  --btn-ghost-bg: color-mix(in srgb, var(--surface) 70%, transparent);
+  --btn-ghost-fg: color-mix(in srgb, var(--paper) 82%, var(--ink));
+  --btn-ghost-bg-hover: color-mix(in srgb, var(--paper) 16%, transparent);
+  --btn-ghost-fg-hover: var(--paper);
+  --btn-ghost-bg-active: color-mix(in srgb, var(--paper) 24%, transparent);
+  --btn-ghost-fg-active: white;
+  --btn-ghost-bg-focus: color-mix(in srgb, var(--paper) 24%, transparent);
+  --btn-ghost-fg-focus: white;
+  --btn-on-bg: color-mix(in srgb, var(--ink) 22%, var(--surface));
+  --btn-on-fg: var(--paper);
+  --btn-on-bg-hover: hsl(from var(--btn-on-bg) calc(h + 12) s calc(l + 4));
+  --btn-on-fg-hover: var(--paper);
+  --btn-on-bg-active: hsl(from var(--btn-on-bg) calc(h - 8) s calc(l - 8));
+  --btn-on-fg-active: var(--paper);
+  --btn-on-bg-focus: hsl(from var(--btn-on-bg) calc(h + 18) s calc(l + 8));
+  --btn-on-fg-focus: var(--surface);
+}
+* {
+  box-sizing: border-box;
+  overscroll-behavior: smooth;
+}
+html,
+body {
+  margin: 0;
+}
+body {
+  min-height: 100svh;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+  -webkit-font-smoothing: antialiased;
+  font-weight: 600;
+  text-rendering: optimizeLegibility;
+  overflow-y: auto;
+  -webkit-text-size-adjust: 100%;
+}
+/* Centered reading column for the lyrics sheet. */
+#stage {
+  position: relative;
+  z-index: 1;
+  margin: 0 auto;
+  padding: 9vmin 6vw 7rem;
+  text-align: left;
+}
+.title {
+  margin: 0 0 2.6rem;
+  font-weight: 700;
+  font-size: clamp(1rem, 9vw, 4rem);
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+.line.hook {
+  display: flex;
+  align-items: baseline;
+  user-select: text;
+  -webkit-user-select: text;
+}
+.block {
+  margin: 0 0 2.4rem;
+}
+.label {
+  margin: 0 0 0.85rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--paper) 60%, var(--ink));
+}
+.line {
+  color: color-mix(in srgb, var(--paper) 30%, var(--ink));
+  margin: 0.18rem 0;
+  font-weight: 600;
+  font-size: var(--line-size, clamp(1rem, 2.3vw, 3rem));
+  line-height: 1.45;
+  white-space: nowrap;
+}
+@media (max-width: 767px) {
+  .line {
+    font-size: clamp(1rem, 4.8vw, 2rem);
+    white-space: normal;
+  }
+}
+/* Fixed control cluster: word-levels + regenerate, bottom-right. */
+.controls-bar {
+  position: fixed;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.icon-btn {
+  --btn-bg: var(--btn-primary-bg);
+  --btn-fg: var(--btn-primary-fg);
+  --btn-bg-hover: var(--btn-primary-bg-hover);
+  --btn-fg-hover: var(--btn-primary-fg-hover);
+  --btn-bg-active: var(--btn-primary-bg-active);
+  --btn-fg-active: var(--btn-primary-fg-active);
+  --btn-bg-focus: var(--btn-primary-bg-focus);
+  --btn-fg-focus: var(--btn-primary-fg-focus);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  color: var(--btn-fg);
+  background: var(--btn-bg);
+  box-shadow: var(--btn-raise);
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.2s, color 0.2s, box-shadow 0.16s, transform 0.1s;
+}
+.icon-btn svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+.icon-btn:hover {
+  background: var(--btn-bg-hover);
+  color: var(--btn-fg-hover);
+  transform: translateY(-1px);
+}
+.icon-btn:active {
+  background: var(--btn-bg-active);
+  color: var(--btn-fg-active);
+  transform: translateY(1px) scale(0.97);
+  box-shadow: var(--btn-press);
+}
+.icon-btn:focus-visible {
+  background: var(--btn-bg-focus);
+  color: var(--btn-fg-focus);
+  outline: none;
+  box-shadow: var(--btn-raise), 0 0 0 3px var(--surface), 0 0 0 5px var(--btn-ring);
+}
+.icon-btn--primary {
+  --btn-bg: var(--btn-primary-bg);
+  --btn-fg: var(--btn-primary-fg);
+  --btn-bg-hover: var(--btn-primary-bg-hover);
+  --btn-fg-hover: var(--btn-primary-fg-hover);
+  --btn-bg-active: var(--btn-primary-bg-active);
+  --btn-fg-active: var(--btn-primary-fg-active);
+  --btn-bg-focus: var(--btn-primary-bg-focus);
+  --btn-fg-focus: var(--btn-primary-fg-focus);
+}
+.icon-btn--ghost {
+  --btn-bg: var(--btn-ghost-bg);
+  --btn-fg: var(--btn-ghost-fg);
+  --btn-bg-hover: var(--btn-ghost-bg-hover);
+  --btn-fg-hover: var(--btn-ghost-fg-hover);
+  --btn-bg-active: var(--btn-ghost-bg-active);
+  --btn-fg-active: var(--btn-ghost-fg-active);
+  --btn-bg-focus: var(--btn-ghost-bg-focus);
+  --btn-fg-focus: var(--btn-ghost-fg-focus);
+  width: 34px;
+  height: 34px;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--paper) 18%, transparent);
+}
+.icon-btn--ghost:hover { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--paper) 26%, transparent); }
+.icon-btn--ghost:active { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--paper) 34%, transparent); }
+.icon-btn--ghost svg { width: 20px; height: 20px; }
+/* Word-levels panel: an in-place dialog on desktop, a bottom sheet on mobile. */
+.panel {
+  position: fixed;
+  inset: auto;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: calc(max(20px, env(safe-area-inset-bottom)) + 56px);
+  width: min(500px, calc(100vw - 40px));
+  margin: 0;
+  padding: 18px 18px 22px;
+  border: none;
+  border-radius: 16px;
+  color: var(--paper);
+  background: color-mix(in srgb, var(--surface) 89%, var(--ink));
+  box-shadow: 0 12px 44px rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  translate: 0 8px;
+  transition: opacity 0.18s ease, translate 0.18s ease;
+}
+.panel[open] { opacity: 1; translate: 0 0; }
+@starting-style {
+  .panel[open] { opacity: 0; translate: 0 8px; }
+}
+.panel__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.panel__title {
+  margin: 0.5rem;
+  font-size: 2rem;
+  font-weight: 800;
+  text-transform: capitalize;
+  color: color-mix(in srgb, var(--paper) 70%, var(--ink));
+}
+.mix-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.icon-btn--ghost:disabled {
+  opacity: 0.25;
+  cursor: default;
+  pointer-events: none;
+}
+.icon-btn--ghost-danger:hover {
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, red 50%, transparent);
+  background: color-mix(in srgb, red 28%, transparent) !important;
+  color: var(--paper) !important;
+}
+/* ─── Mix builder panel ─────────────────────────────────────────────────────── */
+.mix-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 14px;
+  max-height: min(38vh, 260px);
+  overflow-y: auto;
+}
+.mix-empty {
+  padding: 1.4rem 0;
+  text-align: center;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: color-mix(in srgb, var(--paper) 38%, transparent);
+}
+.mix-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--paper) 6%, transparent);
+  cursor: default;
+  transition: background 0.12s, opacity 0.12s;
+}
+.mix-row--dragging {
+  opacity: 0.35;
+}
+.mix-row--drag-over {
+  background: color-mix(in srgb, var(--ink) 22%, transparent);
+  outline: 1px solid color-mix(in srgb, var(--ink) 45%, transparent);
+}
+.mix-row__handle {
+  font-size: 1rem;
+  line-height: 1;
+  color: color-mix(in srgb, var(--paper) 28%, transparent);
+  cursor: grab;
+  padding: 0 2px;
+  user-select: none;
+  -webkit-user-select: none;
+  flex-shrink: 0;
+}
+.mix-row__handle:active {
+  cursor: grabbing;
+}
+.mix-row__label {
+  flex: 1;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--paper) 72%, var(--ink));
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+}
+.mix-row__pos {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: color-mix(in srgb, var(--paper) 38%, var(--ink));
+  flex-shrink: 0;
+}
+.mix-row__count {
+  font-size: 0.85rem;
+  font-weight: 700;
+  min-width: 2ch;
+  text-align: center;
+  color: color-mix(in srgb, var(--paper) 55%, var(--ink));
+}
+.mix-row__btn {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--paper) 12%, transparent);
+  color: color-mix(in srgb, var(--paper) 78%, var(--ink));
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.14s, color 0.14s;
+}
+.mix-row__btn:hover {
+  background: color-mix(in srgb, var(--paper) 22%, transparent);
+  color: var(--paper);
+}
+.mix-row__btn:active {
+  background: color-mix(in srgb, var(--paper) 30%, transparent);
+}
+.mix-row__btn--remove {
+  background: transparent;
+  color: color-mix(in srgb, var(--paper) 32%, transparent);
+}
+.mix-row__btn--remove:hover {
+  background: color-mix(in srgb, red 30%, transparent);
+  color: var(--paper);
+}
+.words-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0 12px;
+  margin-bottom: 12px;
+}
+.words-label {
+  flex: 1;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--paper) 50%, var(--ink));
+}
+.words-control {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.words-control__name {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--paper) 40%, transparent);
+  margin-right: 2px;
+}
+.mix-actions {
+  display: flex;
+  gap: 10px;
+}
+.mix-btn {
+  flex: 1;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--surface);
+  font-size: 0.85rem;
+  font-weight: 800;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.14s;
+}
+.mix-btn:hover {
+  background: hsl(from var(--ink) calc(h + 16) s l);
+}
+.mix-btn:active {
+  background: hsl(from var(--ink) calc(h - 10) s calc(l - 12));
+}
+@media (max-width: 767px) {
+  .panel {
+    inset: auto 0 0;
+    width: 100%;
+    max-width: none;
+    max-height: min(78dvh, calc(100dvh - env(safe-area-inset-top) - 12px));
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 18px 18px 0 0;
+    padding: 20px 20px calc(24px + env(safe-area-inset-bottom));
+    translate: 0 100%;
+  }
+  .panel[open] { translate: 0 0; }
+  @starting-style {
+    .panel[open] { translate: 0 100%; }
+  }
+  .panel::backdrop {
+    background: rgba(0, 0, 0, 0);
+  }
+  .panel[open]::backdrop { background: rgba(0, 0, 0, 0); }
+}
+/* Transport — a single play/stop control for the backing track. */
+.transport {
+  position: fixed;
+  top: max(20px, env(safe-area-inset-top));
+  right: max(20px, env(safe-area-inset-right));
+  z-index: 10;
+}
+.t-btn {
+  --btn-bg: var(--btn-primary-bg);
+  --btn-fg: var(--btn-primary-fg);
+  --btn-bg-hover: var(--btn-primary-bg-hover);
+  --btn-fg-hover: var(--btn-primary-fg-hover);
+  --btn-bg-active: var(--btn-primary-bg-active);
+  --btn-fg-active: var(--btn-primary-fg-active);
+  --btn-bg-focus: var(--btn-primary-bg-focus);
+  --btn-fg-focus: var(--btn-primary-fg-focus);
+  border: none;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-weight: 800;
+  font-size: 13px;
+  cursor: pointer;
+  color: var(--btn-fg);
+  background: var(--btn-bg);
+  box-shadow: var(--btn-raise);
+  -webkit-tap-highlight-color: transparent;
+  transition: background 0.2s, color 0.2s, box-shadow 0.16s, transform 0.1s;
+}
+.t-btn:hover {
+  background: var(--btn-bg-hover);
+  color: var(--btn-fg-hover);
+  transform: translateY(-1px);
+}
+.t-btn:active {
+  background: var(--btn-bg-active);
+  color: var(--btn-fg-active);
+  transform: translateY(1px) scale(0.97);
+  box-shadow: var(--btn-press);
+}
+.t-btn:focus-visible {
+  background: var(--btn-bg-focus);
+  color: var(--btn-fg-focus);
+  outline: none;
+  box-shadow: var(--btn-raise), 0 0 0 3px var(--surface), 0 0 0 5px var(--btn-ring);
+}
+.t-primary {
+  --btn-bg: var(--btn-primary-bg);
+  --btn-fg: var(--btn-primary-fg);
+  --btn-bg-hover: var(--btn-primary-bg-hover);
+  --btn-fg-hover: var(--btn-primary-fg-hover);
+  --btn-bg-active: var(--btn-primary-bg-active);
+  --btn-fg-active: var(--btn-primary-fg-active);
+  --btn-bg-focus: var(--btn-primary-bg-focus);
+  --btn-fg-focus: var(--btn-primary-fg-focus);
+}
+.t-on {
+  --btn-bg: var(--btn-on-bg);
+  --btn-fg: var(--btn-on-fg);
+  --btn-bg-hover: var(--btn-on-bg-hover);
+  --btn-fg-hover: var(--btn-on-fg-hover);
+  --btn-bg-active: var(--btn-on-bg-active);
+  --btn-fg-active: var(--btn-on-fg-active);
+  --btn-bg-focus: var(--btn-on-bg-focus);
+  --btn-fg-focus: var(--btn-on-fg-focus);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 42%, transparent), var(--btn-raise);
+}
+@media (prefers-reduced-motion: reduce) {
+  .icon-btn,
+  .t-btn {
+    transition: background 0.2s, color 0.2s, box-shadow 0.16s;
+  }
+  .icon-btn:hover,
+  .t-btn:hover,
+  .icon-btn:active,
+  .t-btn:active {
+    transform: none;
+  }
+}
